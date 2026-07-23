@@ -1,0 +1,7 @@
+numpy
+scipy
+soundfile
+matplotlib
+jupyter
+ipywidgets
+ipykernel
